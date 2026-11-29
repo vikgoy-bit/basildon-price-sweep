@@ -421,23 +421,42 @@ def _yr_cells(y, base):
 
 
 def build_recommendations(grid):
-    """Compare Big Top's STANDARD (rack) rate against each rival's standard
+    """Compare Big Top's own REAL ongoing rate against each rival's standard
     rate, size by size, and suggest pricing moves.
 
-    Deliberately uses STANDARD rates, not the headline "Discounted" price:
-    the discounted/offer price is often a teaser (e.g. "£1 first month",
-    "50% off"), and comparing teaser depths across competitors who each run
-    very different promo structures isn't a meaningful like-for-like signal
-    for "should we change our price". The standard rate is what a customer
-    actually pays on an ongoing basis once any intro offer ends -- a much
-    fairer basis for a real pricing decision.
+    Rivals: uses their STANDARD (rack) rate, not the headline "Discounted"
+    price -- a rival's discounted/offer price is a time-limited teaser
+    (e.g. "£1 first month", "50% off for 8 weeks") that reverts to the
+    standard rate once the promo ends, so it isn't a meaningful ongoing
+    comparison point.
+
+    Big Top (own): the OPPOSITE basis applies, by design, not an oversight
+    -- corrected 2026-11-28 per Vikas's direct correction. Unlike every
+    rival, Big Top's own "offer_rate" is NOT a reverting teaser (except
+    for the specific, genuinely time-limited "£1 for the first 6 weeks"
+    new-customer-only intro, which doesn't even appear in offer_rate --
+    see Big Top's own raw scrape data: a 50 sq ft unit's offer_rate is
+    £19.13/wk = £82.88/month, which its own pricing_summary text confirms
+    IS the real ongoing monthly rate "after 6 weeks", not itself a further
+    time-limited figure). So for Big Top, offer_rate (where present) IS
+    the real, indefinite, ongoing price a customer pays -- rack_rate is
+    closer to a nominal list price rarely actually charged. Using
+    rack_rate for Big Top here (the previous behaviour, a real bug) made
+    Big Top look more expensive than it actually operates, which could
+    have driven a wrong "you're already cheapest, no need to act" or a
+    wrong "raise your rate" read on sizes where Big Top in fact already
+    undercuts via its standing discount. Sizes with no promo at all
+    (confirmed live: 150/175/250/300/850 sq ft) have rack_rate == offer_rate
+    already, so this correction is a no-op there -- it only changes the
+    comparison for sizes where Big Top runs a genuine standing discount
+    (50/100/125 sq ft as of this writing).
 
     Two categories, both size-by-size:
-    - RAISE opportunity: Big Top's standard rate is comfortably below the
+    - RAISE opportunity: Big Top's real rate is comfortably below the
       cheapest rival's standard rate (>= RAISE_THRESHOLD_PCT gap). Suggests
       a new rate that still keeps Big Top the cheapest in the market (a
       safety margin below the cheapest rival), not matching or exceeding it.
-    - AT-RISK: Big Top's standard rate is above the cheapest rival's by a
+    - AT-RISK: Big Top's real rate is above the cheapest rival's by a
       meaningful margin -- flagged as a competitive risk, not something to
       act on blindly, but worth knowing.
 
@@ -460,7 +479,11 @@ def build_recommendations(grid):
         if bt_entry is None:
             continue
         bt_offer, bt_rack, _, _ = bt_entry
-        bt_standard = bt_rack if bt_rack is not None else bt_offer
+        # bt_standard = Big Top's REAL ongoing rate -- offer_rate preferred
+        # (see this function's docstring for why Big Top is the one
+        # exception to "always use the standard/rack rate for comparison").
+        # Falls back to rack_rate only if offer_rate is somehow missing.
+        bt_standard = bt_offer if bt_offer is not None else bt_rack
 
         # Staleness guard (added 2026-10-10): a rival's own last_seen date
         # might be weeks old if they've stopped offering that size (e.g.
@@ -525,6 +548,11 @@ def build_cheaper_than_us(grid):
     (e.g. Safestore's "£1 for the first month") isn't a meaningful ongoing
     comparison point. Same 14-day staleness guard, so a rival's dropped/
     stale listing can't make them look cheaper than they currently are.
+
+    Big Top (own) is the one exception to that rule, same correction and
+    same reasoning as build_recommendations() -- see that docstring. Uses
+    Big Top's offer_rate (its real, indefinite ongoing rate) rather than
+    rack_rate for the comparison baseline.
     """
     STALE_DAYS = 14
     by_size = {}
@@ -534,7 +562,7 @@ def build_cheaper_than_us(grid):
         if bt_entry is None:
             continue
         bt_offer, bt_rack, _, _ = bt_entry
-        bt_standard = bt_rack if bt_rack is not None else bt_offer
+        bt_standard = bt_offer if bt_offer is not None else bt_rack
 
         cheaper = []
         for comp, (offer, rack, _, last_seen) in entries.items():
