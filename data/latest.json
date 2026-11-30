@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "observations": [
     {
       "competitor": "Shurgard Basildon",
@@ -139,9 +139,9 @@
       "size_sqft": 180,
       "rack_rate": 78.69,
       "offer_rate": 59.08,
-      "welcome_rate": 1,
+      "welcome_rate": 29.53846153846157,
       "per": "week",
-      "promo": "£1 first month; special rate ends 03/12/2026",
+      "promo": "50% off first month; special rate ends 03/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "180 sq ft id=2749"
     },
