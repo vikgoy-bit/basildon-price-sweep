@@ -79,7 +79,7 @@ FIRST MONTH'S RENT
 £16.62/week
 £8.31/week
 Special Price
-See all 12 units
+See all 13 units
 Why choose Shurgard
 
 Safe & secure
@@ -110,8 +110,6 @@ Access hours
 When you can enter your unit
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Mon
-7.00-21.00
 Tue
 7.00-21.00
 Wed
@@ -123,13 +121,13 @@ Fri
 Sat
 7.00-21.00
 Sun
+7.00-21.00
+Mon
 7.00-21.00
 Office hours
 For in-person assistance
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Mon
-9.00-17.30
 Tue
 9.00-17.30
 Wed
@@ -142,11 +140,11 @@ Sat
 Closed
 Sun
 Closed
+Mon
+9.00-17.30
 Phone hours
 For phone assistance
 0126 891 9015
-Mon
-8.00-20.00
 Tue
 8.00-20.00
 Wed
@@ -159,6 +157,8 @@ Sat
 9.00-18.00
 Sun
 9.00-18.00
+Mon
+8.00-20.00
 Self storage units in Basildon
 
 Welcome to Shurgard Basildon, your reliable source for self-storage solutions in the heart of Basildon.
@@ -239,6 +239,30 @@ true
  
 true
 4.9/5 - 278 reviews
+louis bazely
+Shurgard Basildon
+true
+ 
+true
+ 
+true
+ 
+true
+ 
+true
+“Wonderful experience, very helpful, happy to answer all questions and happy to view and demonstraight and to voice helpful opinion”
+Edward
+Shurgard Basildon
+true
+ 
+true
+ 
+true
+ 
+true
+ 
+true
+“Huge thank you to Robbie at Shurgard for his brilliant customer service. He was welcoming, patient, and answered all my questions clearly, making moving my things into storage completely stress-free. A real credit to the team!”
 Neil Blackburn
 Shurgard Basildon
 true
@@ -251,30 +275,6 @@ true
  
 true
 “Sarah was extremely helpful from start to finish from the moment we arrived we was shown around and not pressured and we went away and felt it was the right place for us. Plenty of trolleys and always someone on hand if ever needed. Definitely recommend 5*.”
-Sharon Ajose
-Shurgard Basildon
-true
- 
-true
- 
-true
- 
-true
- 
-true
-“Really easy to book online, really friendly staff , Sarah walked me through the whole process and answered all of my questions !”
-Steve Landers
-Shurgard Basildon
-true
- 
-true
- 
-true
- 
-true
- 
-true
-“Sarah was amazing, very helpful and understanding. You need more people like her, very professional and polite.”
 Read all reviews for Shurgard
 Other storage units near me
 Romford
