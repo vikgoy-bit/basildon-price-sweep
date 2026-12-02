@@ -72,14 +72,14 @@ INPUT.: 0
 INPUT.: 0
 INPUT.: 1/1/0001 12:00:00 AM
 INPUT.: 0
-INPUT.: 57bd089b-a517-4451-88a8-f2badb6ef4dc
+INPUT.: 51069cab-32e7-4ad5-abdb-d3e64c89bb58
 INPUT.: 1
 INPUT.: Personal
 INPUT.: 45cdf219-7d35-4c3f-bf5e-7c044ffc83cd
 INPUT.: 1/1/0001 12:00:00 AM
 BUTTON.btn quote-btn: Get a Quote For This Room
-INPUT.: CfDJ8P_WYI5vFKNNtBVnGGIBpwjG_toaSp-fTS5L0v7VKY7CAtPHKgPRf409T9AVWybp2ijLtp1BEbOwTCRB8uLbT3
-INPUT.: CfDJ8P_WYI5vFKNNtBVnGGIBpwil-hX2yhNH1mgN_ndLYAUbRkRzS52874ngnWf9qmKJEVM8iUeMcCIYHNpS__Ag2l
+INPUT.: CfDJ8IbWHcXBoJlMmbs-WUfk04A31oOThEN94CFphPVVUtU8LYfeglypjlkVXiGxY0VaCcNhYono86DMmPyI3fX8xE
+INPUT.: CfDJ8IbWHcXBoJlMmbs-WUfk04AB8BhxtH2CixY1SxB4yuuCrGS1q7ryv8tdnwW4IpXLUOrB7OD5H89Cn073cp6L19
 BUTTON.slider-btn prev-btn: ‹
 BUTTON.slider-btn next-btn: ›
 INPUT.: 0
@@ -87,13 +87,13 @@ INPUT.: 0
 INPUT.: 0
 INPUT.: 1/1/0001 12:00:00 AM
 INPUT.: 0
-INPUT.: 57bd089b-a517-4451-88a8-f2badb6ef4dc
+INPUT.: 51069cab-32e7-4ad5-abdb-d3e64c89bb58
 INPUT.: 1
 INPUT.: Personal
 INPUT.: 45cdf219-7d35-4c3f-bf5e-7c044ffc83cd
 BUTTON.btn quote-btn: Get a Quote For This Room
-INPUT.: CfDJ8P_WYI5vFKNNtBVnGGIBpwjG_toaSp-fTS5L0v7VKY7CAtPHKgPRf409T9AVWybp2ijLtp1BEbOwTCRB8uLbT3
-INPUT.: CfDJ8P_WYI5vFKNNtBVnGGIBpwj84u06cC4ee5QnqGZOne2fmwh2uicVrvKD9Tfsa_pkkSnkHx5w4w9pWdB8GiMaGb
+INPUT.: CfDJ8IbWHcXBoJlMmbs-WUfk04A31oOThEN94CFphPVVUtU8LYfeglypjlkVXiGxY0VaCcNhYono86DMmPyI3fX8xE
+INPUT.: CfDJ8IbWHcXBoJlMmbs-WUfk04Dz0u13RGzOYn259g8TqHnoZF14-5TTneP0loPPsT0wt9TXaPXi5F0LpFaGvGg-3V
 A.: Storage Location Billericay
 A.: Storage Location Horsham
 A.: Storage Location Clapton Hackney
@@ -113,3 +113,8 @@ A.: Privacy policy
 A.: Cookies
 A.: Sitemap
 A.: Protecting your goods
+BUTTON.fixed-button btn: Christmas Hours
+BUTTON.btn-close: 
+A.: Billericay
+A.: Clapton
+A.: Horsham
