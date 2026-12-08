@@ -20,7 +20,7 @@
       "discount_percent": 25,
       "offer": "Up to 50% off after 6 weeks for £1",
       "pricing_summary": "First 6 weeks £1, then £127.80/month (25% off the standard £170.40/month)",
-      "units_available": 1
+      "units_available": 3
     },
     {
       "size_sqft": 125,
@@ -42,7 +42,7 @@
       "discount_percent": 25,
       "offer": "Up to 50% off after 6 weeks for £1",
       "pricing_summary": "First 6 weeks £1, then £241.77/month (25% off the standard £322.36/month)",
-      "units_available": 5
+      "units_available": 4
     },
     {
       "size_sqft": 175,
@@ -78,5 +78,5 @@
       "units_available": 1
     }
   ],
-  "generated_at": "2026-12-07T05:48:34.609Z"
+  "generated_at": "2026-12-08T05:48:30.595Z"
 }
