@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "observations": [
     {
       "competitor": "Shurgard Basildon",
@@ -9,7 +9,7 @@
       "offer_rate": 8.54,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "25 sq ft id=2244"
     },
@@ -21,7 +21,7 @@
       "offer_rate": 29.54,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "50 sq ft id=2188"
     },
@@ -33,7 +33,7 @@
       "offer_rate": 16.62,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "35 sq ft id=2241"
     },
@@ -45,7 +45,7 @@
       "offer_rate": 8.31,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "Locker 20 sq ft id=3079"
     },
@@ -57,7 +57,7 @@
       "offer_rate": 8.31,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "20 sq ft id=2236"
     },
@@ -69,7 +69,7 @@
       "offer_rate": 15,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "30 sq ft id=2231"
     },
@@ -81,7 +81,7 @@
       "offer_rate": 25.85,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "75 sq ft id=2196"
     },
@@ -93,7 +93,7 @@
       "offer_rate": 31.62,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "55 sq ft id=2747"
     },
@@ -105,7 +105,7 @@
       "offer_rate": 46.62,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "100 sq ft id=2185"
     },
@@ -113,11 +113,11 @@
       "competitor": "Shurgard Basildon",
       "metric": "unit",
       "size_sqft": 130,
-      "rack_rate": 69.46,
-      "offer_rate": 52.38,
-      "welcome_rate": 26.19230769230772,
+      "rack_rate": 68.08,
+      "offer_rate": 51.23,
+      "welcome_rate": 25.61538461538464,
       "per": "week",
-      "promo": "50% off first month; special rate ends 10/12/2026",
+      "promo": "50% off first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "130 sq ft id=2220"
     },
@@ -129,7 +129,7 @@
       "offer_rate": 55.85,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "150 sq ft id=2750"
     },
@@ -138,10 +138,10 @@
       "metric": "unit",
       "size_sqft": 180,
       "rack_rate": null,
-      "offer_rate": 82.62,
+      "offer_rate": 81.23,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "180 sq ft id=2749"
     },
@@ -150,10 +150,10 @@
       "metric": "unit",
       "size_sqft": 200,
       "rack_rate": null,
-      "offer_rate": 90.46,
+      "offer_rate": 88.62,
       "welcome_rate": 1,
       "per": "week",
-      "promo": "£1 first month; special rate ends 10/12/2026",
+      "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "200 sq ft id=2184"
     },
@@ -272,35 +272,35 @@
       "metric": "unit",
       "size_sqft": null,
       "rack_rate": null,
-      "offer_rate": 7.85,
+      "offer_rate": 11.77,
       "per": "week",
       "promo": "",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "Storage units from £7.85 / week"
+      "raw": "Storage units from £11.77 / week"
     },
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
       "size_sqft": null,
       "rack_rate": null,
-      "offer_rate": 8.08,
+      "offer_rate": 7.38,
       "per": "week",
       "promo": "",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "Storage units from £8.08 / week"
+      "raw": "Storage units from £7.38 / week"
     },
     {
       "competitor": "Make Space (Billericay)",
       "metric": "quote_after_test_form",
       "size_sqft": 10,
       "rack_rate": 17.98,
-      "offer_rate": 12.98,
-      "intro_rate": 6.49,
+      "offer_rate": 13.98,
+      "intro_rate": 6.99,
       "intro_weeks": 12,
       "per": "week",
-      "promo": "50% off (£6.49/wk) for first 12 weeks",
+      "promo": "50% off (£6.99/wk) for first 12 weeks",
       "source": "https://www.makespaceselfstorage.co.uk/get-a-household-quote/?step=3",
-      "raw": "intro=6.49 ongoing_std=17.98 ongoing_web=12.98"
+      "raw": "intro=6.99 ongoing_std=17.98 ongoing_web=13.98"
     },
     {
       "competitor": "Make Space (Billericay)",
@@ -333,26 +333,26 @@
       "metric": "quote_after_test_form",
       "size_sqft": 35,
       "rack_rate": 40.98,
-      "offer_rate": 28.98,
-      "intro_rate": 14.49,
+      "offer_rate": 32.98,
+      "intro_rate": 16.49,
       "intro_weeks": 12,
       "per": "week",
-      "promo": "50% off (£14.49/wk) for first 12 weeks",
+      "promo": "50% off (£16.49/wk) for first 12 weeks",
       "source": "https://www.makespaceselfstorage.co.uk/get-a-household-quote/?step=3",
-      "raw": "intro=14.49 ongoing_std=40.98 ongoing_web=28.98"
+      "raw": "intro=16.49 ongoing_std=40.98 ongoing_web=32.98"
     },
     {
       "competitor": "Make Space (Billericay)",
       "metric": "quote_after_test_form",
       "size_sqft": 50,
       "rack_rate": 49.98,
-      "offer_rate": 34.98,
-      "intro_rate": 17.49,
+      "offer_rate": 39.98,
+      "intro_rate": 19.99,
       "intro_weeks": 12,
       "per": "week",
-      "promo": "50% off (£17.49/wk) for first 12 weeks",
+      "promo": "50% off (£19.99/wk) for first 12 weeks",
       "source": "https://www.makespaceselfstorage.co.uk/get-a-household-quote/?step=3",
-      "raw": "intro=17.49 ongoing_std=49.98 ongoing_web=34.98"
+      "raw": "intro=19.99 ongoing_std=49.98 ongoing_web=39.98"
     },
     {
       "competitor": "Make Space (Billericay)",
@@ -384,27 +384,27 @@
       "competitor": "Make Space (Billericay)",
       "metric": "quote_after_test_form",
       "size_sqft": 125,
-      "rack_rate": 106.98,
-      "offer_rate": 91.98,
-      "intro_rate": 45.99,
+      "rack_rate": 101.98,
+      "offer_rate": 101.98,
+      "intro_rate": 50.99,
       "intro_weeks": 12,
       "per": "week",
-      "promo": "50% off (£45.99/wk) for first 12 weeks",
+      "promo": "50% off (£50.99/wk) for first 12 weeks",
       "source": "https://www.makespaceselfstorage.co.uk/get-a-household-quote/?step=3",
-      "raw": "intro=45.99 ongoing_std=106.98 ongoing_web=91.98"
+      "raw": "intro=50.99 ongoing_std=101.98 ongoing_web="
     },
     {
       "competitor": "Make Space (Billericay)",
       "metric": "quote_after_test_form",
       "size_sqft": 150,
-      "rack_rate": 104.98,
-      "offer_rate": 104.98,
-      "intro_rate": 52.49,
+      "rack_rate": 109.98,
+      "offer_rate": 109.98,
+      "intro_rate": 54.99,
       "intro_weeks": 12,
       "per": "week",
-      "promo": "50% off (£52.49/wk) for first 12 weeks",
+      "promo": "50% off (£54.99/wk) for first 12 weeks",
       "source": "https://www.makespaceselfstorage.co.uk/get-a-household-quote/?step=3",
-      "raw": "intro=52.49 ongoing_std=104.98 ongoing_web="
+      "raw": "intro=54.99 ongoing_std=109.98 ongoing_web="
     },
     {
       "competitor": "Make Space (Billericay)",
