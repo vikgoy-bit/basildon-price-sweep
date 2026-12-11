@@ -24,13 +24,13 @@
     },
     {
       "size_sqft": 125,
-      "monthly_price": 286,
+      "monthly_price": 288.87,
       "intro_price": 1,
       "intro_weeks": 6,
-      "offer_monthly_price": 214.5,
+      "offer_monthly_price": 216.65,
       "discount_percent": 25,
       "offer": "Up to 50% off after 6 weeks for £1",
-      "pricing_summary": "First 6 weeks £1, then £214.50/month (25% off the standard £286.00/month)",
+      "pricing_summary": "First 6 weeks £1, then £216.65/month (25% off the standard £288.87/month)",
       "units_available": 1
     },
     {
@@ -42,7 +42,7 @@
       "discount_percent": 25,
       "offer": "Up to 50% off after 6 weeks for £1",
       "pricing_summary": "First 6 weeks £1, then £241.77/month (25% off the standard £322.36/month)",
-      "units_available": 4
+      "units_available": 3
     },
     {
       "size_sqft": 175,
@@ -78,5 +78,5 @@
       "units_available": 1
     }
   ],
-  "generated_at": "2026-12-10T05:48:17.397Z"
+  "generated_at": "2026-12-11T05:48:24.917Z"
 }
