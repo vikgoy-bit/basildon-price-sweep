@@ -26,7 +26,7 @@ true
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
 0126 891 9015
-Office: closed now
+Office: closed now, open at 9.00
 Access: closed now, open at 7.00
  
 All
@@ -110,8 +110,6 @@ Access hours
 When you can enter your unit
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Sun
-7.00-21.00
 Mon
 7.00-21.00
 Tue
@@ -123,13 +121,13 @@ Thu
 Fri
 7.00-21.00
 Sat
+7.00-21.00
+Sun
 7.00-21.00
 Office hours
 For in-person assistance
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Sun
-Closed
 Mon
 9.00-17.30
 Tue
@@ -141,12 +139,12 @@ Thu
 Fri
 9.00-17.30
 Sat
+Closed
+Sun
 Closed
 Phone hours
 For phone assistance
 0126 891 9015
-Sun
-9.00-18.00
 Mon
 8.00-20.00
 Tue
@@ -158,6 +156,8 @@ Thu
 Fri
 8.00-20.00
 Sat
+9.00-18.00
+Sun
 9.00-18.00
 Self storage units in Basildon
 
@@ -239,7 +239,7 @@ true
  
 true
 4.9/5 - 281 reviews
-louis bazely
+Tracy White
 Shurgard Basildon
 true
  
@@ -250,8 +250,8 @@ true
 true
  
 true
-“Wonderful experience, very helpful, happy to answer all questions and happy to view and demonstraight and to voice helpful opinion”
-Edward
+“Exceptional service from start to finish. Seamless, great & clear communication & straight forward app & checking in & out. Sarah introduced us to the unit & was very helpful. Highly recommend”
+keith etherington
 Shurgard Basildon
 true
  
@@ -262,8 +262,8 @@ true
 true
  
 true
-“Huge thank you to Robbie at Shurgard for his brilliant customer service. He was welcoming, patient, and answered all my questions clearly, making moving my things into storage completely stress-free. A real credit to the team!”
-Neil Blackburn
+“Staff are incredibly helpful and knowledgeable, can't thank them enough for their assistance, incredible team”
+Charlie tasker-reid
 Shurgard Basildon
 true
  
@@ -274,7 +274,7 @@ true
 true
  
 true
-“Sarah was extremely helpful from start to finish from the moment we arrived we was shown around and not pressured and we went away and felt it was the right place for us. Plenty of trolleys and always someone on hand if ever needed. Definitely recommend 5*.”
+“Thanks to Robbie and Sarah helping me sort a unit during a stressful house move, they helped ease the process. Thanks again guys”
 Read all reviews for Shurgard
 Other storage units near me
 Romford
