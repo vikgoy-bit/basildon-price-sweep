@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "observations": [
     {
       "competitor": "Shurgard Basildon",
@@ -48,18 +48,6 @@
       "promo": "£1 first month; special rate ends 17/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "Locker 20 sq ft id=3079"
-    },
-    {
-      "competitor": "Shurgard Basildon",
-      "metric": "unit",
-      "size_sqft": 20,
-      "rack_rate": 16.62,
-      "offer_rate": 8.31,
-      "welcome_rate": 1,
-      "per": "week",
-      "promo": "£1 first month; special rate ends 17/12/2026",
-      "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
-      "raw": "20 sq ft id=2236"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -236,24 +224,24 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 20,
+      "size_sqft": 30,
       "rack_rate": null,
-      "offer_rate": 16.62,
+      "offer_rate": 30,
       "per": "week",
-      "promo": "20 sq ft £1 FIRST MONTH'S RENT £16",
+      "promo": "30 sq ft £1 FIRST MONTH'S RENT £30",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "20 sq ft £1 FIRST MONTH'S RENT £16.62/week £8.31/week Special Price"
+      "raw": "30 sq ft £1 FIRST MONTH'S RENT £30.00/week £15.00/week Special Price"
     },
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 20,
+      "size_sqft": 30,
       "rack_rate": null,
-      "offer_rate": 8.31,
+      "offer_rate": 15,
       "per": "week",
-      "promo": "20 sq ft £1 FIRST MONTH'S RENT £16",
+      "promo": "30 sq ft £1 FIRST MONTH'S RENT £30",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "20 sq ft £1 FIRST MONTH'S RENT £16.62/week £8.31/week Special Price"
+      "raw": "30 sq ft £1 FIRST MONTH'S RENT £30.00/week £15.00/week Special Price"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -442,7 +430,18 @@
       "per": "week",
       "promo": "Up to 50% off after 6 weeks for £1",
       "source": "https://bigtopselfstorage.com/api/public/rex/pricing",
-      "raw": "{\"size_sqft\":50,\"monthly_price\":170.4,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":127.8,\"discount_percent\":25,\"offer\":\"Up to 50% off after 6 weeks for £1\",\"pricing_summary\":\"First 6 weeks £1, then £127.80/month (25% off the standard £170.40/month)\",\"units_available\":3}"
+      "raw": "{\"size_sqft\":50,\"monthly_price\":170.4,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":127.8,\"discount_percent\":25,\"offer\":\"Up to 50% off after 6 weeks for £1\",\"pricing_summary\":\"First 6 weeks £1, then £127.80/month (25% off the standard £170.40/month)\",\"units_available\":2}"
+    },
+    {
+      "competitor": "Big Top (own)",
+      "metric": "unit",
+      "size_sqft": 100,
+      "rack_rate": 62.12,
+      "offer_rate": 46.59,
+      "per": "week",
+      "promo": "Up to 50% off after 6 weeks for £1",
+      "source": "https://bigtopselfstorage.com/api/public/rex/pricing",
+      "raw": "{\"size_sqft\":100,\"monthly_price\":269.2,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":201.9,\"discount_percent\":25,\"offer\":\"Up to 50% off after 6 weeks for £1\",\"pricing_summary\":\"First 6 weeks £1, then £201.90/month (25% off the standard £269.20/month)\",\"units_available\":1}"
     },
     {
       "competitor": "Big Top (own)",
@@ -453,7 +452,7 @@
       "per": "week",
       "promo": "Up to 50% off after 6 weeks for £1",
       "source": "https://bigtopselfstorage.com/api/public/rex/pricing",
-      "raw": "{\"size_sqft\":150,\"monthly_price\":322.36,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":241.77,\"discount_percent\":25,\"offer\":\"Up to 50% off after 6 weeks for £1\",\"pricing_summary\":\"First 6 weeks £1, then £241.77/month (25% off the standard £322.36/month)\",\"units_available\":3}"
+      "raw": "{\"size_sqft\":150,\"monthly_price\":322.36,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":241.77,\"discount_percent\":25,\"offer\":\"Up to 50% off after 6 weeks for £1\",\"pricing_summary\":\"First 6 weeks £1, then £241.77/month (25% off the standard £322.36/month)\",\"units_available\":2}"
     },
     {
       "competitor": "Big Top (own)",
@@ -490,7 +489,7 @@
     }
   ],
   "warnings": [
-    "Shurgard: API returned 12 units (full ladder).",
+    "Shurgard: API returned 11 units (full ladder).",
     "Make Space 20 sq ft: TimeoutError: locator.click: Timeout 2000ms exceeded.",
     "storageking: ON HOLD (testing) — not run this sweep."
   ]
