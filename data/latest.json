@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "observations": [
     {
       "competitor": "Shurgard Basildon",
@@ -16,6 +16,18 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
+      "size_sqft": 25,
+      "rack_rate": 16.85,
+      "offer_rate": 8.54,
+      "welcome_rate": 1,
+      "per": "week",
+      "promo": "£1 first month; special rate ends 24/12/2026",
+      "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
+      "raw": "25 sq ft id=2244"
+    },
+    {
+      "competitor": "Shurgard Basildon",
+      "metric": "unit",
       "size_sqft": 35,
       "rack_rate": 33,
       "offer_rate": 16.62,
@@ -24,18 +36,6 @@
       "promo": "£1 first month; special rate ends 24/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
       "raw": "35 sq ft id=2241"
-    },
-    {
-      "competitor": "Shurgard Basildon",
-      "metric": "unit",
-      "size_sqft": 75,
-      "rack_rate": null,
-      "offer_rate": 52.62,
-      "welcome_rate": 1,
-      "per": "week",
-      "promo": "£1 first month; special rate ends 24/12/2026",
-      "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
-      "raw": "75 sq ft id=2196"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -100,6 +100,18 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
+      "size_sqft": 75,
+      "rack_rate": null,
+      "offer_rate": 52.62,
+      "welcome_rate": 1,
+      "per": "week",
+      "promo": "£1 first month; special rate ends 24/12/2026",
+      "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
+      "raw": "75 sq ft id=2196"
+    },
+    {
+      "competitor": "Shurgard Basildon",
+      "metric": "unit",
       "size_sqft": 100,
       "rack_rate": null,
       "offer_rate": 62.08,
@@ -159,6 +171,28 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
+      "size_sqft": 25,
+      "rack_rate": null,
+      "offer_rate": 16.85,
+      "per": "week",
+      "promo": "25 sq ft £1 FIRST MONTH'S RENT £16",
+      "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
+      "raw": "25 sq ft £1 FIRST MONTH'S RENT £16.85/week £8.54/week Special Price Most popular"
+    },
+    {
+      "competitor": "Shurgard Basildon",
+      "metric": "unit",
+      "size_sqft": 25,
+      "rack_rate": null,
+      "offer_rate": 8.54,
+      "per": "week",
+      "promo": "25 sq ft £1 FIRST MONTH'S RENT £16",
+      "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
+      "raw": "25 sq ft £1 FIRST MONTH'S RENT £16.85/week £8.54/week Special Price Most popular"
+    },
+    {
+      "competitor": "Shurgard Basildon",
+      "metric": "unit",
       "size_sqft": 35,
       "rack_rate": null,
       "offer_rate": 33,
@@ -177,17 +211,6 @@
       "promo": "35 sq ft £1 FIRST MONTH'S RENT £33",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
       "raw": "35 sq ft £1 FIRST MONTH'S RENT £33.00/week £16.62/week Special Price Most popular"
-    },
-    {
-      "competitor": "Shurgard Basildon",
-      "metric": "unit",
-      "size_sqft": 75,
-      "rack_rate": null,
-      "offer_rate": 52.62,
-      "per": "week",
-      "promo": "75 sq ft £1 FIRST MONTH'S RENT £52",
-      "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "75 sq ft £1 FIRST MONTH'S RENT £52.62/week Most popular"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -479,7 +502,7 @@
     }
   ],
   "warnings": [
-    "Shurgard: API returned 12 units (full ladder).",
+    "Shurgard: API returned 13 units (full ladder).",
     "Make Space 20 sq ft: TimeoutError: locator.click: Timeout 2000ms exceeded.",
     "storageking: ON HOLD (testing) — not run this sweep."
   ]
