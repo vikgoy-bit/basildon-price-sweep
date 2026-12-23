@@ -108,43 +108,41 @@ Access hours
 When you can enter your unit
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Tue
-7.00-21.00
 Wed
 7.00-21.00
 Thu 24/12/2026
 7.00-21.00
 Fri 25/12/2026
 7.00-21.00
-Sat 26/12/2026
+Sat
 7.00-21.00
 Sun
 7.00-21.00
-Mon
+Mon 28/12/2026
+7.00-21.00
+Tue
 7.00-21.00
 Office hours
 For in-person assistance
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Tue
-9.00-17.30
 Wed
 9.00-17.30
 Thu 24/12/2026
 9.00-15.00
 Fri 25/12/2026
 Closed
-Sat 26/12/2026
+Sat
 Closed
 Sun
 Closed
-Mon
+Mon 28/12/2026
+Closed
+Tue
 9.00-17.30
 Phone hours
 For phone assistance
 0126 891 9015
-Tue
-8.00-20.00
 Wed
 8.00-20.00
 Thu
@@ -156,6 +154,8 @@ Sat
 Sun
 9.00-18.00
 Mon
+8.00-20.00
+Tue
 8.00-20.00
 Self storage units in Basildon
 
