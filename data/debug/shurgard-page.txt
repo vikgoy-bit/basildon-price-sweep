@@ -26,7 +26,7 @@ true
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
 0126 891 9015
-Office: closed now, open at 9.00
+Office: closed now
 Access: closed now, open at 7.00
  
 All
@@ -48,18 +48,18 @@ m²
 FIRST MONTH'S RENT
 £39.23/week
 Most popular
-35 sq ft
-£1
-FIRST MONTH'S RENT
-£33.00/week
-£16.62/week
-Special Price
-Most popular
 25 sq ft
 £1
 FIRST MONTH'S RENT
 £16.85/week
 £8.54/week
+Special Price
+Most popular
+35 sq ft
+£1
+FIRST MONTH'S RENT
+£33.00/week
+£16.62/week
 Special Price
 Most popular
 Locker
@@ -108,8 +108,6 @@ Access hours
 When you can enter your unit
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Thu 24/12/2026
-7.00-21.00
 Fri 25/12/2026
 7.00-21.00
 Sat
@@ -121,13 +119,13 @@ Mon 28/12/2026
 Tue
 7.00-21.00
 Wed
+7.00-21.00
+Thu 31/12/2026
 7.00-21.00
 Office hours
 For in-person assistance
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Thu 24/12/2026
-9.00-15.00
 Fri 25/12/2026
 Closed
 Sat
@@ -140,11 +138,11 @@ Tue
 9.00-17.30
 Wed
 9.00-17.30
+Thu 31/12/2026
+9.00-15.00
 Phone hours
 For phone assistance
 0126 891 9015
-Thu
-8.00-20.00
 Fri
 8.00-20.00
 Sat
@@ -156,6 +154,8 @@ Mon
 Tue
 8.00-20.00
 Wed
+8.00-20.00
+Thu
 8.00-20.00
 Self storage units in Basildon
 
