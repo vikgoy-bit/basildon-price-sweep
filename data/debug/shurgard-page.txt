@@ -26,7 +26,7 @@ true
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
 0126 891 9015
-Office: closed now
+Office: closed now, open at 9.00
 Access: closed now, open at 7.00
  
 All
@@ -108,8 +108,6 @@ Access hours
 When you can enter your unit
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Mon 28/12/2026
-7.00-21.00
 Tue
 7.00-21.00
 Wed
@@ -122,12 +120,12 @@ Sat
 7.00-21.00
 Sun
 7.00-21.00
+Mon
+7.00-21.00
 Office hours
 For in-person assistance
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Mon 28/12/2026
-Closed
 Tue
 9.00-17.30
 Wed
@@ -140,11 +138,11 @@ Sat
 Closed
 Sun
 Closed
+Mon
+9.00-17.30
 Phone hours
 For phone assistance
 0126 891 9015
-Mon
-8.00-20.00
 Tue
 8.00-20.00
 Wed
@@ -157,6 +155,8 @@ Sat
 9.00-18.00
 Sun
 9.00-18.00
+Mon
+8.00-20.00
 Self storage units in Basildon
 
 Welcome to Shurgard Basildon, your reliable source for self-storage solutions in the heart of Basildon.
