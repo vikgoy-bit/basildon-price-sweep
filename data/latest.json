@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "observations": [
     {
       "competitor": "Shurgard Basildon",
@@ -28,14 +28,14 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 25,
-      "rack_rate": 16.85,
-      "offer_rate": 8.54,
+      "size_sqft": 30,
+      "rack_rate": 30,
+      "offer_rate": 15,
       "welcome_rate": 1,
       "per": "week",
       "promo": "£1 first month; special rate ends 31/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
-      "raw": "25 sq ft id=2244"
+      "raw": "30 sq ft id=2231"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -52,14 +52,14 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 30,
-      "rack_rate": 30,
-      "offer_rate": 15,
+      "size_sqft": 20,
+      "rack_rate": 16.62,
+      "offer_rate": 8.31,
       "welcome_rate": 1,
       "per": "week",
       "promo": "£1 first month; special rate ends 31/12/2026",
       "source": "https://www.shurgard.com/en-gb/api/stores/73/units",
-      "raw": "30 sq ft id=2231"
+      "raw": "20 sq ft id=2236"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -193,24 +193,24 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 25,
+      "size_sqft": 30,
       "rack_rate": null,
-      "offer_rate": 16.85,
+      "offer_rate": 30,
       "per": "week",
-      "promo": "25 sq ft £1 FIRST MONTH'S RENT £16",
+      "promo": "30 sq ft £1 FIRST MONTH'S RENT £30",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "25 sq ft £1 FIRST MONTH'S RENT £16.85/week £8.54/week Special Price Most popular"
+      "raw": "30 sq ft £1 FIRST MONTH'S RENT £30.00/week £15.00/week Special Price Most popular"
     },
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 25,
+      "size_sqft": 30,
       "rack_rate": null,
-      "offer_rate": 8.54,
+      "offer_rate": 15,
       "per": "week",
-      "promo": "25 sq ft £1 FIRST MONTH'S RENT £16",
+      "promo": "30 sq ft £1 FIRST MONTH'S RENT £30",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "25 sq ft £1 FIRST MONTH'S RENT £16.85/week £8.54/week Special Price Most popular"
+      "raw": "30 sq ft £1 FIRST MONTH'S RENT £30.00/week £15.00/week Special Price Most popular"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -237,24 +237,24 @@
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 30,
+      "size_sqft": 20,
       "rack_rate": null,
-      "offer_rate": 30,
+      "offer_rate": 16.62,
       "per": "week",
-      "promo": "30 sq ft £1 FIRST MONTH'S RENT £30",
+      "promo": "20 sq ft £1 FIRST MONTH'S RENT £16",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "30 sq ft £1 FIRST MONTH'S RENT £30.00/week £15.00/week Special Price"
+      "raw": "20 sq ft £1 FIRST MONTH'S RENT £16.62/week £8.31/week Special Price"
     },
     {
       "competitor": "Shurgard Basildon",
       "metric": "unit",
-      "size_sqft": 30,
+      "size_sqft": 20,
       "rack_rate": null,
-      "offer_rate": 15,
+      "offer_rate": 8.31,
       "per": "week",
-      "promo": "30 sq ft £1 FIRST MONTH'S RENT £30",
+      "promo": "20 sq ft £1 FIRST MONTH'S RENT £16",
       "source": "https://www.shurgard.com/en-gb/self-storage-uk/essex/basildon",
-      "raw": "30 sq ft £1 FIRST MONTH'S RENT £30.00/week £15.00/week Special Price"
+      "raw": "20 sq ft £1 FIRST MONTH'S RENT £16.62/week £8.31/week Special Price"
     },
     {
       "competitor": "Shurgard Basildon",
@@ -443,7 +443,7 @@
       "per": "week",
       "promo": "Up to 50% off after 6 weeks for £1",
       "source": "https://bigtopselfstorage.com/api/public/rex/pricing",
-      "raw": "{\"size_sqft\":25,\"monthly_price\":73.67,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":36.84,\"discount_percent\":50,\"offer\":\"Up to 50% off after 6 weeks for £1\",\"pricing_summary\":\"First 6 weeks £1, then £36.84/month (50% off the standard £73.67/month)\",\"units_available\":5}"
+      "raw": "{\"size_sqft\":25,\"monthly_price\":73.67,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":36.84,\"discount_percent\":50,\"offer\":\"Up to 50% off after 6 weeks for £1\",\"pricing_summary\":\"First 6 weeks £1, then £36.84/month (50% off the standard £73.67/month)\",\"units_available\":4}"
     },
     {
       "competitor": "Big Top (own)",
@@ -471,12 +471,12 @@
       "competitor": "Big Top (own)",
       "metric": "unit",
       "size_sqft": 75,
-      "rack_rate": 43.95,
-      "offer_rate": 43.95,
+      "rack_rate": 44.95,
+      "offer_rate": 44.95,
       "per": "week",
       "promo": "£1 for the first 6 weeks (new customers)",
       "source": "https://bigtopselfstorage.com/api/public/rex/pricing",
-      "raw": "{\"size_sqft\":75,\"monthly_price\":190.45,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":null,\"discount_percent\":null,\"offer\":\"£1 for the first 6 weeks (new customers)\",\"pricing_summary\":\"First 6 weeks £1, then £190.45/month (the standard rate)\",\"units_available\":1}"
+      "raw": "{\"size_sqft\":75,\"monthly_price\":194.78,\"intro_price\":1,\"intro_weeks\":6,\"offer_monthly_price\":null,\"discount_percent\":null,\"offer\":\"£1 for the first 6 weeks (new customers)\",\"pricing_summary\":\"First 6 weeks £1, then £194.78/month (the standard rate)\",\"units_available\":1}"
     },
     {
       "competitor": "Big Top (own)",
