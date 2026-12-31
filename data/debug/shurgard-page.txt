@@ -43,17 +43,17 @@ For a 3 bedroom house or larger
 DISPLAY BY
 sq ft
 m²
-50 sq ft
-£1
-FIRST MONTH'S RENT
-£39.23/week
-Most popular
 35 sq ft
 £1
 FIRST MONTH'S RENT
 £33.00/week
 £16.62/week
 Special Price
+Most popular
+50 sq ft
+£1
+FIRST MONTH'S RENT
+£39.23/week
 Most popular
 30 sq ft
 £1
@@ -77,7 +77,7 @@ FIRST MONTH'S RENT
 £16.62/week
 £8.31/week
 Special Price
-See all 13 units
+See all 14 units
 Why choose Shurgard
 
 Safe & secure
@@ -108,8 +108,6 @@ Access hours
 When you can enter your unit
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Wed
-7.00-21.00
 Thu 31/12/2026
 7.00-21.00
 Fri 01/01/2027
@@ -122,12 +120,12 @@ Mon
 7.00-21.00
 Tue
 7.00-21.00
+Wed
+7.00-21.00
 Office hours
 For in-person assistance
 St Hilary Retail Park, Miles Gray Road
 Basildon SS14 3UL
-Wed
-9.00-17.30
 Thu 31/12/2026
 9.00-15.00
 Fri 01/01/2027
@@ -140,11 +138,11 @@ Mon
 9.00-17.30
 Tue
 9.00-17.30
+Wed
+9.00-17.30
 Phone hours
 For phone assistance
 0126 891 9015
-Wed
-8.00-20.00
 Thu
 8.00-20.00
 Fri
@@ -156,6 +154,8 @@ Sun
 Mon
 8.00-20.00
 Tue
+8.00-20.00
+Wed
 8.00-20.00
 Self storage units in Basildon
 
